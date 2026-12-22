@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@layer base {
+  input, select, button { border: 1px solid #94a3b8; border-radius: 6px; padding: 4px 10px; }
+  button { cursor: pointer; }
+  button:disabled { opacity: .4; cursor: default; }
+}
